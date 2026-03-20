@@ -1,6 +1,6 @@
 {
   "name": "@lupmit/gemini-api",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Async TypeScript wrapper for Gemini web app",
   "keywords": [
     "gemini",
@@ -9,7 +9,7 @@
     "typescript",
     "llm"
   ],
-  "author": "UZQueen",
+  "author": "lupmit",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -21,13 +21,15 @@
   },
   "homepage": "https://github.com/lupmit/gemini-api/tree/master/typescript",
   "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
-    }
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
   },
   "sideEffects": false,
   "files": [

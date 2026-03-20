@@ -40,7 +40,7 @@ npm publish --access public
 ## Quick Start
 
 ```ts
-import { GeminiClient, Model } from "./dist/index.js";
+import { GeminiClient, Model } from "@lupmit/gemini-api";
 
 const client = new GeminiClient({
   secure1psid: process.env.SECURE_1PSID,
