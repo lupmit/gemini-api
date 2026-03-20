@@ -1,0 +1,59 @@
+{
+  "name": "@lupmit/gemini-api",
+  "version": "0.1.0",
+  "description": "Async TypeScript wrapper for Gemini web app",
+  "keywords": [
+    "gemini",
+    "google",
+    "api",
+    "typescript",
+    "llm"
+  ],
+  "author": "UZQueen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lupmit/gemini-api.git",
+    "directory": "typescript"
+  },
+  "bugs": {
+    "url": "https://github.com/lupmit/gemini-api/issues"
+  },
+  "homepage": "https://github.com/lupmit/gemini-api/tree/master/typescript",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "dev": "tsc -w -p tsconfig.json",
+    "start": "npm run build && node run.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm run clean && npm run test && npm run pack:check"
+  },
+  "dependencies": {
+    "undici": "^6.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}
