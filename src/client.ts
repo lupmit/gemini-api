@@ -118,6 +118,8 @@ export class GeminiClient {
     this.refreshInterval = Math.max((options.refreshInterval ?? 540) * 1000, 60_000);
 
     const auth = await getAccessToken(this.jar, this.proxy, this.verify);
+    await rotate1PsidTs(this.jar, this.proxy);
+
     this.accessToken = auth.accessToken;
     this.buildLabel = auth.buildLabel;
     this.sessionId = auth.sessionId;

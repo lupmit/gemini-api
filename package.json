@@ -1,6 +1,6 @@
 {
   "name": "@lupmit/gemini-api",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Async TypeScript wrapper for Gemini web app",
   "keywords": [
     "gemini",
